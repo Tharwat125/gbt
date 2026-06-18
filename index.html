@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tharwat GPT</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+
+        <div class="header">
+            <h1>🚀 Tharwat GPT</h1>
+            <p>مولد أفكار البوستات الخاص بثروت</p>
+        </div>
+
+        <div class="form-box">
+
+            <label>البراند</label>
+            <select id="brand">
+                <option value="ghalya">غالية بازار</option>
+                <option value="hamees">هاميس</option>
+            </select>
+
+            <label>نوع البوست</label>
+            <select id="type">
+                <option value="teaser">تشويقي</option>
+                <option value="engagement">تفاعلي</option>
+                <option value="sales">بيعي</option>
+                <option value="awareness">توعوي</option>
+            </select>
+
+            <button onclick="generateIdea()">
+                Generate Idea
+            </button>
+
+        </div>
+
+        <div id="result" class="result-box">
+
+            <h2>🎯 النتيجة هتظهر هنا</h2>
+
+            <div class="result-item">
+                <strong>الهيدلاين:</strong>
+                <p id="headline">---</p>
+            </div>
+
+            <div class="result-item">
+                <strong>الفكرة:</strong>
+                <p id="idea">---</p>
+            </div>
+
+            <div class="result-item">
+                <strong>الألوان:</strong>
+                <p id="colors">---</p>
+            </div>
+
+            <div class="result-item">
+                <strong>اللاي أوت:</strong>
+                <p id="layout">---</p>
+            </div>
+
+            <div class="result-item">
+                <strong>Prompt:</strong>
+                <p id="prompt">---</p>
+            </div>
+
+        </div>
+
+    </div>
+
+    <script src="ideas.js"></script>
+    <script src="script.js"></script>
+
+</body>
+</html>
